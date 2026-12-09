@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.vibepptai/vibeppt",
+  "title": "VibePPT",
+  "description": "Presentation designer for AI assistants: 19 layouts, 14 styles, editable PPTX, PNG and PDF export.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vibepptai.com/en/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vibepptai.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your VibePPT API key (sk-ppt-...)>. Get a free key at https://vibepptai.com/en/#pricing",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
