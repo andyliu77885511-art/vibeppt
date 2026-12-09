@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vibeppt": {
+      "url": "https://vibepptai.com/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}
