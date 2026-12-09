@@ -2,6 +2,8 @@
 
 **VibePPT** is a hosted [MCP](https://modelcontextprotocol.io) server that gives Claude, Cursor, WorkBuddy and any remote-MCP client a slide designer. Your assistant writes the content; VibePPT handles layout, colour and alignment, then exports a **native, editable PowerPoint (.pptx)**, 4K PNG images and PDF.
 
+> **Not to be confused with:** VibePPT MCP (vibepptai.com) is not affiliated with vibeppt.ai or Alibaba Cloud's "Vibe PPT". 请勿混淆：本项目与 vibeppt.ai、阿里云"Vibe PPT"无关。
+
 [Website](https://vibepptai.com/en/) · [中文](#中文说明) · [Guides](https://vibepptai.com/en/guide/) · [Pricing](https://vibepptai.com/en/#pricing) · [llms.txt](https://vibepptai.com/llms.txt)
 
 | | |
