@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vibeppt": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://vibepptai.com/mcp",
+               "--header", "Authorization:Bearer YOUR_KEY"]
+    }
+  }
+}
